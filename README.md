@@ -25,9 +25,10 @@ For people who are comfortable using a terminal.
 
 ### B. Browser extension
 
-For everyone else. It works in Chrome and Edge, and needs no terminal.
+For everyone else. It works in Chrome and Edge on a computer (not on a phone or tablet), and needs no terminal.
 
-- **Download:** [`leo-export-extension.zip`](browser-extension/leo-export-extension.zip?raw=true)
+- **Download:** [`leo-export-extension.zip`](https://raw.githubusercontent.com/michaeledwardmarks/LEO_downloader/main/browser-extension/leo-export-extension.zip)
+  If the link does not work, open the [`browser-extension` folder](https://github.com/michaeledwardmarks/LEO_downloader/tree/main/browser-extension), select `leo-export-extension.zip` and use the download icon.
 - **How to use it:** [`browser-extension/README.md`](browser-extension/README.md)
 
 ---
@@ -42,7 +43,6 @@ For everyone else. It works in Chrome and Edge, and needs no terminal.
 ## Problems
 
 Open an issue, and say which tool you used and whether you are on Windows or Mac. Include the message you saw. Do not attach exported documents, and check any log you attach for project titles or names first.
-
 
 ## Credit
 
