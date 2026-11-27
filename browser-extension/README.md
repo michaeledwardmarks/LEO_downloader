@@ -6,8 +6,7 @@ It only works on `leo.lshtm.ac.uk`, sends nothing to anyone, and keeps no copies
 
 ## 1. Download the extension
 
-1. On GitHub, open the `browser-extension` folder and click **`leo-export-extension.zip`**.
-2. Click **Download** (it may be labelled **Download raw file** or **View raw**). The zip saves to your Downloads folder.
+1. On GitHub, follow the instructions to download the **leo-export-extension.zip**
 
 Already have the zip, or reading this from inside it? Go to step 2.
 
