@@ -6,7 +6,8 @@ It only works on `leo.lshtm.ac.uk`, sends nothing to anyone, and keeps no copies
 
 ## 1. Download the extension
 
-1. On GitHub, follow the instructions to download the **leo-export-extension.zip**
+1. On GitHub, open the `browser-extension` folder and click **`leo-export-extension.zip`**.
+2. Click **Download** (it may be labelled **Download raw file** or **View raw**). The zip saves to your Downloads folder.
 
 Already have the zip, or reading this from inside it? Go to step 2.
 
@@ -33,19 +34,22 @@ You will put these back in step 7.
 
 ## 3. Install
 
-1. If you already have an older version installed, open `chrome://extensions` (Edge: `edge://extensions`) and click **Remove** on **LEO Project Exporter** first. Then unzip `leo-export-extension.zip`. On Windows, right-click it and choose **Extract All**.
-2. Move the unzipped folder somewhere permanent, such as Documents. Do not delete it while you use the extension.
-3. Type `chrome://extensions` into the address bar and press Enter (Edge: `edge://extensions`).
-4. Switch on **Developer mode**. In Chrome it is the toggle at the top right of the page. In Edge it is in the left menu. When it is on, the buttons **Load unpacked**, **Pack extension** and **Update** appear under the search box, as in the picture.
+1. **Only if you already have an older version of this extension installed:** open `chrome://extensions` (Edge: `edge://extensions`), find **LEO Project Exporter**, and click **Remove**. Do not carry on using the old folder: the steps below use the newly downloaded copy. If you have never installed this extension, skip to the next step.
+
+2. **Now unzip `leo-export-extension.zip`.** On a Mac, double-click it. On Windows, right-click it and choose **Extract All**. This makes a folder called `leo-export-extension`.
+
+3. Move the `leo-export-extension` folder somewhere permanent, such as Documents. Do not delete it while you use the extension.
+4. Type `chrome://extensions` into the address bar and press Enter (Edge: `edge://extensions`).
+5. Switch on **Developer mode**. In Chrome it is the toggle at the top right of the page. In Edge it is in the left menu. When it is on, the buttons **Load unpacked**, **Pack extension** and **Update** appear under the search box, as in the picture.
 
    ![The Chrome extensions page with Developer mode switched on, and the Load unpacked button at the left](images/extensions-page.png)
 
-5. Click **Load unpacked**. In the window that opens, select the `leo-export-extension` folder and click **Select**. When the folder is highlighted, the right-hand column should list `background.js`, `content.js`, `icons`, `manifest.json`, `MORE_INFORMATION.md` and `README.md`, as in the picture. If it does not, you are one level too high or too low: open the folder and look again.
+6. Click **Load unpacked**. In the window that opens, select the `leo-export-extension` folder and click **Select**. When the folder is highlighted, the right-hand column should list `background.js`, `content.js`, `icons`, `manifest.json`, `MORE_INFORMATION.md` and `README.md`, as in the picture. If it does not, you are one level too high or too low: open the folder and look again.
 
    ![The Mac folder window with leo-export-extension selected and its files listed on the right](images/choose-folder.png)
 
    The pictures are from a Mac. Windows looks similar. If you downloaded everything with **Code > Download ZIP** (step 1), select the `browser-extension` folder instead.
-6. Click the puzzle-piece icon in the toolbar, then the pin next to **LEO Project Exporter**.
+7. Click the puzzle-piece icon in the toolbar, then the pin next to **LEO Project Exporter**.
 
 ## 4. Change three settings
 
@@ -86,10 +90,10 @@ The export contains research documents and committee correspondence. Copy it to 
 
 ## 7. Remove the extension and restore your settings
 
-This does not touch your exported files.
+This removes the extension and the copy of it that you downloaded. It does not touch your exported projects: keep the `LEO_export` folder (or the name you chose) in your Downloads folder, or wherever you moved it.
 
 1. Open `chrome://extensions` (Edge: `edge://extensions`). Find **LEO Project Exporter** and click **Remove**.
-2. Delete the unzipped folder and the zip.
+2. Delete the extension's own files only: the unzipped `leo-export-extension` folder and `leo-export-extension.zip`. Do **not** delete your `LEO_export` folder, which holds your exported projects.
 3. Switch **Developer mode** off.
 4. On the **Downloads** page, switch **Ask where to save each file before downloading** back on if it was on before. Restore **Location** if you changed it.
 5. On the **Automatic downloads** page, remove `leo.lshtm.ac.uk` from the **Allow** list if it was not there before.
