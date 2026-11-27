@@ -36,9 +36,16 @@ You will put these back in step 7.
 
 1. If you already have an older version installed, open `chrome://extensions` (Edge: `edge://extensions`) and click **Remove** on **LEO Project Exporter** first. Then unzip `leo-export-extension.zip`. On Windows, right-click it and choose **Extract All**.
 2. Move the unzipped folder somewhere permanent, such as Documents. Do not delete it while you use the extension.
-3. Open `chrome://extensions` (Edge: `edge://extensions`).
-4. Switch on **Developer mode** (Chrome: top right. Edge: left menu).
-5. Click **Load unpacked** and choose the folder that contains `manifest.json`.
+3. Type `chrome://extensions` into the address bar and press Enter (Edge: `edge://extensions`).
+4. Switch on **Developer mode**. In Chrome it is the toggle at the top right of the page. In Edge it is in the left menu. When it is on, the buttons **Load unpacked**, **Pack extension** and **Update** appear under the search box, as in the picture.
+
+   ![The Chrome extensions page with Developer mode switched on, and the Load unpacked button at the left](images/extensions-page.png)
+
+5. Click **Load unpacked**. In the window that opens, select the `leo-export-extension` folder and click **Select**. When the folder is highlighted, the right-hand column should list `background.js`, `content.js`, `icons`, `manifest.json`, `MORE_INFORMATION.md` and `README.md`, as in the picture. If it does not, you are one level too high or too low: open the folder and look again.
+
+   ![The Mac folder window with leo-export-extension selected and its files listed on the right](images/choose-folder.png)
+
+   The pictures are from a Mac. Windows looks similar. If you downloaded everything with **Code > Download ZIP** (step 1), select the `browser-extension` folder instead.
 6. Click the puzzle-piece icon in the toolbar, then the pin next to **LEO Project Exporter**.
 
 ## 4. Change three settings
